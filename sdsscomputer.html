@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SDSS Computer Centre</title>
+  <meta name="description" content="Swasti Dass Sewa Sansthan - Computer Centre | MS Office, Tally, Programming, Graphics">
+  <style>
+    :root{--accent:#0b74da;--dark:#0b2540;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans',Helvetica,Arial;line-height:1.5;margin:0;color:#111}
+    header{background:linear-gradient(90deg,var(--accent),#2b6cb0);color:#fff;padding:18px}
+    .container{max-width:1000px;margin:0 auto;padding:20px}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:700;font-size:1.25rem}
+    .navlinks{display:flex;gap:12px}
+    .btn{background:rgba(255,255,255,0.15);padding:8px 12px;border-radius:8px;color:#fff;text-decoration:none}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:40px 0}
+    .hero h1{font-size:2rem;margin:0}
+    .hero p{color:var(--muted);margin:6px 0 0}
+    .card{background:#fff;border-radius:12px;box-shadow:0 6px 20px rgba(11,37,64,0.08);padding:18px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .course{padding:12px;border-radius:10px;border:1px solid #eee}
+    footer{background:#0b2540;color:#fff;padding:20px;margin-top:28px}
+    form{display:grid;gap:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #ddd;width:100%}
+    .socials{display:flex;gap:10px}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(1,1fr)}nav .navlinks{display:none}.hero{padding:20px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">SDSS - Computer Centre</div>
+        <div class="navlinks">
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#courses">Courses</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Learn Computers from Basic to Advanced</h1>
+        <p>MS Office | Tally | Programming | Graphics — SDSS (Swasti Dass Sewa Sansthan). Ashok Vihar. Practical, Professional, Affordable.</p>
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" href="#contact">Enroll Now: 8287579654</a>
+          <a class="btn" href="#courses">View Courses</a>
+        </div>
+      </div>
+      <div class="card">
+        <strong>Quick info</strong>
+        <p style="margin:6px 0">?? Address: Ashok Vihar / Wazirpur Village (update as needed)</p>
+        <p style="margin:6px 0">?? Contact: 8287579654 / 9318351490</p>
+        <p style="margin:6px 0">?? Instagram: @sdss.centre • YouTube: @sdss.centre</p>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:14px">
+      <div class="card">
+        <h2>About SDSS Computer Centre</h2>
+        <p>Swasti Dass Sewa Sansthan runs skill-building classes for youth and local residents. Our computer centre focuses on hands-on training, small batch sizes and certification preparation.</p>
+      </div>
+    </section>
+
+    <section id="courses" style="margin-top:14px">
+      <h2>Courses Offered</h2>
+      <div class="grid" style="margin-top:8px">
+        <div class="course card">
+          <h3>Basic Computer</h3>
+          <p>Computer fundamentals, typing, file management — duration 3 month.</p>
+        </div>
+        <div class="course card">
+          <h3>MS Office</h3>
+          <p>MS Word, Excel (formulas), PowerPoint — practical projects included.</p>
+        </div>
+        <div class="course card">
+          <h3>Tally & Accounts</h3>
+          <p>Basic bookkeeping, Tally prime, GST entries — job-oriented.</p>
+        </div>
+
+        <div class="course card">
+          <h3>Programming</h3>
+          <p>Python / C basics — small projects and exercises.</p>
+        </div>
+        <div class="course card">
+          <h3>Graphics</h3>
+          <p>Basic Photoshop / Canva design for social media.</p>
+        </div>
+        <div class="course card">
+          <h3>Short Courses</h3>
+          <p>Typing speed, resume-building, interview skills.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:18px">
+      <div class="card">
+        <h2>Contact / Enroll</h2>
+        <p>Phone: <strong>8287579654</strong> / <strong>9318351490</strong></p>
+        <form onsubmit="handleSubmit(event)">
+          <input type="text" id="name" placeholder="Your Name" required>
+          <input type="tel" id="phone" placeholder="Phone Number" required>
+          <input type="text" id="course" placeholder="Which Course are interested">
+          <textarea id="msg" rows="4" placeholder="tell me something else (optional)"></textarea>
+          <button type="submit" class="btn">Submit</button>
+        </form>
+        <p style="margin-top:8px;color:var(--muted);">Form submission will open your WhatsApp to send a message (mobile device).</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;flex-direction:column;gap:8px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>SDSS - Swasti Dass Sewa Sansthan</strong>
+          <div style="color:var(--muted)">Empowering youth with digital skills</div>
+        </div>
+        <div class="socials">
+          <div style="color:var(--muted)">Instagram: @sdss.centre</div>
+          <div style="color:var(--muted)">YouTube: @sdss.centre</div>
+        </div>
+      </div>
+      <div style="color:var(--muted);font-size:0.9rem">© SDSS • Contact: 8287579654 • Address: WP-234 Wazirpur Village Ashok Vihar Delhi :- 110052 — Update address as needed</div>
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const n=document.getElementById('name').value.trim();
+      const p=document.getElementById('phone').value.trim();
+      const c=document.getElementById('course').value.trim();
+      const m=document.getElementById('msg').value.trim();
+      const text = encodeURIComponent(`Namaste!\nName: ${n}\nPhone: ${p}\nCourse: ${c}\nMessage: ${m}`);
+      // open WhatsApp (web or app) to send message
+      const wa = `https://wa.me/91${p.replace(/[^0-9]/g,'')}?text=${text}`;
+      window.open(wa,'_blank');
+    }
+  </script>
+</body>
+</html>
